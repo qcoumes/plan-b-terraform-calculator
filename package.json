@@ -22,24 +22,24 @@
     "center-icons": "tsx scripts/center_icons.ts"
   },
   "dependencies": {
-    "@dagrejs/dagre": "3.1.3",
-    "vue": "3.5.44"
+    "@dagrejs/dagre": "3.1.4",
+    "vue": "3.5.47"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@types/node": "20.19.43",
-    "@vitejs/plugin-vue": "6.0.10",
+    "@vitejs/plugin-vue": "6.1.1",
     "@vue/eslint-config-typescript": "14.9.0",
-    "eslint": "10.14.0",
-    "eslint-plugin-vue": "10.12.0",
-    "globals": "17.14.0",
+    "eslint": "10.16.0",
+    "eslint-plugin-vue": "10.13.0",
+    "globals": "17.15.0",
     "jiti": "2.7.0",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.1",
-    "vite": "8.3.5",
+    "typescript-eslint": "8.74.0",
+    "vite": "8.4.1",
     "vitest": "4.1.12",
-    "vue-eslint-parser": "10.4.1",
-    "vue-tsc": "3.3.14"
+    "vue-eslint-parser": "10.5.1",
+    "vue-tsc": "3.4.0"
   }
 }
